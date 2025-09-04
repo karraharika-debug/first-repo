@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .nav-container{
+            background-color: rgb(180, 141, 141);
+            padding: 20px;
+            
+            min-width:fit-content;
+            display: flex;
+            place-self: center;
+        }
+        .div-container{
+            
+            
+            background: linear-gradient(90deg,rgb(48, 48, 167),whitesmoke,brown,rgb(181, 50, 10));
+         border-radius: 30px;
+         padding: 30px;
+         colour:whitesmoke;
+        font-size: 30px;
+        background-size: 200% 200%;
+        
+        
+        animation: wavemove 7s ease infinite, hari 5s ease infinite;
+        
+        }
+        @keyframes wavemove {
+
+            0%{
+                background-position: 0% 50%;
+            }
+            50%{
+                background-position: 100% 50%;
+            }
+            100%{
+                background-position: 0% 50%;
+            }
+        }
+        @keyframes hari{
+            0%{
+                border-radius: 0% 50%;
+            }
+            50%{
+                border-radius: 50% 100%;
+                
+            }
+            100%{
+                border-radius: 0% 50%;
+            }
+        }
+
+
+    
+     
+    </style>
+</head>
+<body>
+    <div>
+        <nav class="nav-container">
+            <a href="">Home</a>
+            <br><br>
+            <a href="">About</a>
+            <br>
+                    <a href="">Contact</a>
+            <a href="">Help</a>
+            
+        </nav>
+    </div>
+    <p>
+        <div>
+            <nav class="div-container">
+        This is Harika
+        <br> <br>
+        From HYD
+        <br> <br>      
+        Email-harikakarra.2@gmail.com
+        <br><br>
+        Contact-7801000698
+        <br><br>
+        Reporting From MRECW
+
+        </nav>
+        </div>
+    </p>
+    
+</body>
+</html>

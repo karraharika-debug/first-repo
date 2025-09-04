@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .outer-div{
+            background: linear-gradient(45deg,rgb(77, 151, 168), rgb(182, 166, 58), rgb(89, 85, 85));
+             padding: 20px ;
+            overflow: hidden;
+            box-shadow: 0px 4px 6px rgb(35, 32, 32);
+            width: 100%;
+            background-size: 100%;
+            animation: move 5s ease infinite;
+        }
+
+        @keyframes move{
+            0%{
+                background-position: 0% 50%;
+            
+            }
+            100%{
+                background-position: 0% 100%;
+            }
+        }
+        .outer-div:hover .inner-div{
+            animation-play-state: paused;
+        }
+        .inner-div{
+            display: flex;
+            padding: 20px 0px;
+            width: calc(250px*5);
+            animation: sliding 15s linear infinite;
+        }
+        img{
+            width: 250px;
+            height:150px;
+            margin-right: 20px;
+            box-shadow: 2px 2px 8px rgb(241, 237, 237);
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        @keyframes sliding{
+            0%{
+                transform: translateX(0%);
+            }
+            100%{
+                transform: translateX(-50%);
+            }
+        }
+
+    </style>
+</head>
+<body>
+  <div class="outer-div">
+    <div class="inner-div">
+    
+
+        
+        <img src="ai1.jpeg" alt="ai1">
+        <img src="ai2.jpeg" alt="ai2">
+        <img src="ai3.jpeg" alt="ai3">
+        <img src="ai4.jpeg" alt="ai4">
+        <img src="ai5.jpeg" alt="ai5">
+        
+    </div>
+  </div>
+</body>
+</html>
